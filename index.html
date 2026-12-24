@@ -134,7 +134,7 @@ for(const f of FORTUNES){const cell=document.createElement('div');cell.className
 
 /* COUNTER CONFIG: นำ URL Web App จาก Google Apps Script ที่ลงท้าย /exec มาใส่ในเครื่องหมายคำพูด */
 // เช่น 'https://script.google.com/macros/s/DEPLOYMENT_ID/exec'
-const COUNTER_WEB_APP = '';
+const COUNTER_WEB_APP = 'https://script.google.com/macros/s/AKfycbyXvin0ue7lmcy6BVibDa1LoBLDcTX9iwThylIPpq4tXfxgW72BPS_nlsr4lTKV5suA/exec';
 
 function bangkokDateKey(now = new Date()) {
   const parts = new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Bangkok',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);
