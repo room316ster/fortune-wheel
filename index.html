@@ -4,12 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#6e3038">
-<title>วงล้อชะตา • ทำนายดวงประจำปี V2.0</title>
+<title>วงล้อชะตา • ทำนายดวงประจำปี V3.0</title>
 <style>
 :root{--ink:#372929;--muted:#766760;--wine:#702d38;--wine2:#9a4551;--gold:#c79949;--paper:#fffdfa;--line:#e7d9c7;--bg:#f8f3ea;--good:#38654b;--warn:#9a5a22}
 *{box-sizing:border-box}body{margin:0;font-family:Tahoma,"Leelawadee UI","Noto Sans Thai",sans-serif;color:var(--ink);background:radial-gradient(ellipse at 50% 0,#fcecd0 0,transparent 46%),var(--bg);line-height:1.7}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #bf8d3c;outline-offset:3px}
 header{height:72px;border-bottom:1px solid #e7d9c7;background:#fffcf5b3;display:flex;align-items:center;justify-content:center}header .wrap{width:min(1160px,92%);display:flex;align-items:center;gap:12px}.brandmark{width:44px;height:44px;display:grid;place-items:center;border:1px solid #d8b77b;border-radius:50%;font-size:26px;color:var(--wine);background:#fff7e5}.brand{font-weight:bold;font-size:20px;color:var(--wine)}.navlabel{margin-left:auto;font-size:13px;color:var(--muted)}main{max-width:1160px;margin:auto;padding:34px 24px 42px}.intro{text-align:center;margin-bottom:28px}.intro .eyebrow{color:var(--wine);font-weight:bold;font-size:13px;letter-spacing:.07em}.intro h1{font-size:clamp(30px,4.1vw,50px);line-height:1.25;letter-spacing:-.02em;margin:6px 0 10px;color:var(--wine)}.intro p{margin:0;color:var(--muted);font-size:16px}.grid{display:grid;grid-template-columns:minmax(310px,.93fr) minmax(0,1.07fr);gap:26px;align-items:start}.card{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 12px 36px #5937100b}.wheel-card{padding:20px}.wheel-header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:13px}.wheel-header strong{font-size:17px}.tag{font-size:12px;color:var(--wine);border:1px solid #dec1b7;border-radius:100px;padding:3px 10px;white-space:nowrap}.wheel{position:relative;margin:auto;width:100%;max-width:470px;overflow:hidden;border:1px solid #dab96e;border-radius:15px;background:#fff1d5}.wheel img{display:block;width:100%;height:auto}.marker{position:absolute;left:0;top:0;transform:translate(-50%,-50%);border:3px solid #80172f;border-radius:30%;background:#ffeab52b;box-shadow:0 0 0 3px #fff7d7,0 0 0 7px #a12d4380,0 0 23px 7px #fff4b9;display:none;pointer-events:none}.marker.show{display:block;animation:appear .65s ease-out}.marker::after{content:'ตำแหน่งของคุณ';position:absolute;left:50%;top:-12px;transform:translateX(-50%);background:#702d38;color:white;font-size:clamp(10px,2.5vw,14px);font-weight:bold;white-space:nowrap;padding:2px 8px;border-radius:50px;box-shadow:0 2px 6px #0002}.wheel-note{font-size:12px;color:var(--muted);text-align:center;margin:12px 0 0}.card h2{font-size:23px;line-height:1.35;margin:0 0 5px;color:var(--wine)}.hint{font-size:14px;color:var(--muted);margin:0 0 20px}.field{margin-bottom:17px}.field-label{display:block;font-weight:bold;margin-bottom:8px;font-size:14px}.gender{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gender label{position:relative;cursor:pointer}.gender input{position:absolute;opacity:0;width:1px;height:1px}.gender span{display:flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--line);border-radius:12px;padding:13px;background:#fff;min-height:52px}.gender input:checked+span{border:2px solid var(--wine);background:#fff3ef;color:var(--wine);font-weight:bold;padding:12px}.gender input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}.years{display:grid;grid-template-columns:1fr 1fr;gap:14px}.year{width:100%;border:1px solid #d8cbbb;border-radius:12px;padding:12px 13px;background:white;color:var(--ink);min-width:0;font-size:18px}.help{color:var(--muted);font-size:12px;margin:6px 0 0}.primary{width:100%;border:none;border-radius:12px;padding:14px;background:linear-gradient(120deg,var(--wine),var(--wine2));color:white;font-weight:bold;font-size:16px;box-shadow:0 6px 16px #702d3821}.primary:hover{filter:brightness(1.08)}.error{margin:10px 0 0;color:#9b2730;font-size:14px}.result{border-top:1px solid var(--line);margin-top:22px;padding-top:20px}.placeholder{border:1px dashed #dccbb5;background:#faf6ef;border-radius:15px;text-align:center;padding:27px 12px;color:var(--muted);font-size:14px}.placeholder b{font-size:16px;display:block;color:var(--wine)}.result-top{background:linear-gradient(130deg,#fff4db,#fffaf0);border:1px solid #ebd3a4;padding:19px;border-radius:16px}.result-top .meta{font-size:13px;color:var(--muted)}.result-top h3{margin:3px 0;font-size:33px;color:var(--wine);line-height:1.4}.status{display:inline-block;font-size:13px;font-weight:bold;padding:3px 10px;border-radius:100px;background:#e6f0e4;color:var(--good)}.status.warn{background:#fbe8cf;color:var(--warn)}.prediction{margin:12px 0 1px;line-height:1.8}.advice{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:34px 1fr;gap:9px}.advice:last-child{border:0}.advice-icon{width:32px;height:32px;border-radius:9px;background:#f6ede1;display:grid;place-items:center;font-weight:bold;color:var(--wine)}.advice b{display:block;font-size:14px}.advice p{font-size:14px;margin:1px 0;color:var(--muted)}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.secondary{flex:1;border:1px solid #d9c5b0;border-radius:10px;color:var(--wine);background:#fff;padding:9px 12px;font-size:14px;font-weight:bold;white-space:nowrap}.secondary:hover{background:#f9eee4}.details{margin-top:26px;padding:0 22px}.details summary{padding:17px 0;font-weight:bold;color:var(--wine);cursor:pointer}.meaning-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;padding:0 0 20px}.meaning{padding:12px;background:#f8f3ea;border-radius:10px;font-size:13px;color:var(--muted)}.meaning strong{display:block;color:var(--ink);font-size:14px}.foot{text-align:center;margin-top:22px;color:var(--muted);font-size:12px}.foot p{margin:3px 0}.hidden,[hidden]{display:none!important}@keyframes appear{0%{opacity:0;transform:translate(-50%,-50%) scale(1.16)}100%{opacity:1;transform:translate(-50%,-50%) scale(1)}}@media(max-width:760px){header{height:62px}.brand{font-size:18px}.navlabel{display:none}main{padding:22px 14px 32px}.intro{margin-bottom:19px}.grid{grid-template-columns:1fr;gap:18px}.form-card{order:0}.wheel-card{order:1}.card{border-radius:18px;padding:18px}.wheel-card{padding:14px}.meaning-grid{grid-template-columns:repeat(2,1fr)}.details{padding:0 16px}.intro p{font-size:14px}.result-top h3{font-size:29px}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}@media print{body{background:white}header,.intro,.form-block,.actions,.details,.foot,.placeholder{display:none!important}main{padding:0}.grid{display:grid;grid-template-columns:45% 55%;gap:10px}.card{box-shadow:none;padding:12px}.result{border:0;margin:0;padding:0}.wheel-card{order:0}.form-card{order:1}}
 .section-title{font-size:17px;margin:22px 0 2px;color:var(--wine)}.result-jump{display:none;margin:10px 0 0;font-size:13px}.result-jump a{color:var(--wine);font-weight:bold;text-decoration:underline;text-underline-offset:3px}.practice{margin-top:14px;border:1px solid var(--line);background:#fffcf7;border-radius:15px;padding:15px 17px;break-inside:avoid}.practice h4{font-size:16px;margin:0 0 5px;color:var(--wine)}.practice p{font-size:14px;margin:0}.practice .practice-note{font-size:12px;color:var(--muted);margin-bottom:7px}.practice ul{padding-left:21px;margin:7px 0 0;font-size:14px}.practice li+li{margin-top:6px}.practice.caution{background:#fff7ea;border-color:#ead2a8}.practice.caution h4{color:#91581e}.practice.merit{background:#f3f7ef;border-color:#d6e2ce}.practice.merit h4{color:#38654b}.thought{background:#f4e9e6;border-left:4px solid var(--wine);margin:15px 0 0;padding:12px 15px;border-radius:0 12px 12px 0;break-inside:avoid}.thought span{color:var(--muted);font-size:12px}.thought p{font-weight:bold;font-size:15px;margin:3px 0;color:var(--wine)}.advice-icon{font-size:16px}.advice{break-inside:avoid}#wheelCard{scroll-margin-top:15px}@media(max-width:760px){.result-jump{display:block}}@media print{.result-jump{display:none} .practice,.advice{break-inside:avoid}.grid{display:block}.wheel-card{max-width:75%;margin:0 auto 12px;break-inside:avoid}.wheel img{max-height:370px;width:auto;max-width:100%;margin:auto}.marker{display:none!important}.card{border:0}.form-card{padding:0}.result-top{break-inside:avoid}}
+.counter-card{display:flex;align-items:center;gap:24px;justify-content:space-between;margin-top:24px;padding:18px 22px}.counter-title{font-size:16px;font-weight:bold;color:var(--wine);margin:0}.counter-sub{font-size:12px;color:var(--muted);margin:2px 0 0}.counter-stats{display:grid;grid-template-columns:repeat(2,minmax(100px,1fr));gap:12px;flex:0 1 380px}.counter-stat{background:#f8f3ea;border-radius:12px;padding:10px 16px;border:1px solid var(--line)}.counter-stat span{display:block;font-size:12px;color:var(--muted)}.counter-stat strong{display:block;font-size:24px;color:var(--wine);line-height:1.45;font-variant-numeric:tabular-nums}.counter-status{font-size:12px;margin:4px 0 0;color:var(--muted)}@media(max-width:620px){.counter-card{flex-direction:column;align-items:stretch;gap:10px;padding:16px}.counter-stats{flex:auto}.counter-stat{padding:10px 12px}}@media print{.counter-card{display:none!important}}
 </style>
 </head>
 <body>
@@ -45,7 +46,11 @@ header{height:72px;border-bottom:1px solid #e7d9c7;background:#fffcf5b3;display:
 </div></div>
 </section></div>
 <details class="card details"><summary>ความหมายของทั้ง 12 ตำแหน่ง</summary><div class="meaning-grid" id="meanings"></div></details>
-<footer class="foot"><p>คำทำนายและวิธีทำบุญเป็นการตีความเชิงสัญลักษณ์ตามความเชื่อ ไม่ใช่การทำนายอนาคตที่ยืนยันได้ การทำบุญไม่รับประกันว่าจะเปลี่ยนชะตา และไม่จำเป็นต้องเสียเงิน</p><p>คำนวณในอุปกรณ์ของคุณเอง ไม่จัดเก็บหรือส่งข้อมูลส่วนตัวไปยังเซิร์ฟเวอร์</p></footer>
+<section class="card counter-card" aria-label="สถิติผู้เข้าชมเว็บไซต์">
+<div><h2 class="counter-title">สถิติผู้เข้าชมเว็บไซต์</h2><p class="counter-sub">นับประมาณหนึ่งครั้งต่อเบราว์เซอร์ต่อวัน (เวลาไทย)</p><p id="counterStatus" class="counter-status" role="status">ยังไม่ได้เชื่อมต่อระบบนับผู้เข้าชม</p></div>
+<div class="counter-stats" aria-live="polite"><div class="counter-stat"><span>เข้าชมวันนี้</span><strong id="visitorToday">—</strong></div><div class="counter-stat"><span>เข้าชมสะสม</span><strong id="visitorTotal">—</strong></div></div>
+</section>
+<footer class="foot"><p>คำทำนายและวิธีทำบุญเป็นการตีความเชิงสัญลักษณ์ตามความเชื่อ ไม่ใช่การทำนายอนาคตที่ยืนยันได้ การทำบุญไม่รับประกันว่าจะเปลี่ยนชะตา และไม่จำเป็นต้องเสียเงิน</p><p>คำนวณดวงในอุปกรณ์ของคุณเอง ไม่ส่งเพศหรือปีเกิดไปยังเซิร์ฟเวอร์ หากเปิดระบบนับผู้เข้าชม จะใช้รหัสสุ่มรายวันและวันที่เพื่อคำนวณสถิติ</p></footer>
 </main>
 <script>
 'use strict';
@@ -126,6 +131,97 @@ async function copyText(){
 $('copy').addEventListener('click',copyText);
 $('share').addEventListener('click',async()=>{if(!lastText)return;if(navigator.share){try{await navigator.share({title:'ผลคำทำนายวงล้อชะตา',text:lastText});}catch(e){if(e.name!=='AbortError')await copyText();}}else await copyText();});
 for(const f of FORTUNES){const cell=document.createElement('div');cell.className='meaning';const title=document.createElement('strong');title.textContent=f.n;cell.append(title,document.createTextNode(f.theme));$('meanings').append(cell);}
+
+/* COUNTER CONFIG: นำ URL Web App จาก Google Apps Script ที่ลงท้าย /exec มาใส่ในเครื่องหมายคำพูด */
+// เช่น 'https://script.google.com/macros/s/DEPLOYMENT_ID/exec'
+const COUNTER_WEB_APP = '';
+
+function bangkokDateKey(now = new Date()) {
+  const parts = new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Bangkok',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);
+  const part = name => parts.find(p=>p.type===name).value;
+  return part('year')+'-'+part('month')+'-'+part('day');
+}
+
+function dailyVisitorToken() {
+  const day = bangkokDateKey();
+  const key = 'fortune-wheel-visitor-v1';
+  try {
+    const stored = JSON.parse(localStorage.getItem(key)||'null');
+    if (stored && stored.day===day && /^[a-f0-9]{32}$/.test(stored.token)) return stored.token;
+  } catch (_) {}
+  const bytes = new Uint8Array(16);
+  crypto.getRandomValues(bytes);
+  const token = Array.from(bytes, n=>n.toString(16).padStart(2,'0')).join('');
+  try { localStorage.setItem(key, JSON.stringify({day,token})); } catch (_) {}
+  return token;
+}
+function counterEndpoint(value) {
+  try {
+    const url = new URL(value);
+    if (url.origin!=='https://script.google.com' || !/^\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(url.pathname) || url.search || url.hash) return null;
+    return url.href;
+  } catch (_) { return null; }
+}
+
+// JSONP อ่านเฉพาะยอดรวม ไม่มีการเปลี่ยนข้อมูลจาก GET
+function getCounterStats(endpoint, token) {
+  return new Promise((resolve,reject)=>{
+    const script=document.createElement('script');
+    const url=new URL(endpoint);
+    url.searchParams.set('visitor',token);
+    url.searchParams.set('callback','fortuneCounterResponse');
+    url.searchParams.set('_',String(Date.now()));
+    let finished=false;
+    const end=(data,error)=>{
+      if(finished)return;
+      finished=true;
+      clearTimeout(timer);
+      delete window.fortuneCounterResponse;
+      script.remove();
+      if(error)reject(error);
+      else resolve(data);
+    };
+    const timer=setTimeout(()=>end(null,new Error('timeout')),12000);
+    window.fortuneCounterResponse=data=>end(data,null);
+    script.onerror=()=>end(null,new Error('network'));
+    script.referrerPolicy='no-referrer';
+    script.src=url.href;
+    document.head.appendChild(script);
+  });
+}
+
+async function initVisitorCounter() {
+  const status=$('counterStatus');
+  const endpoint=counterEndpoint(COUNTER_WEB_APP);
+  if(!endpoint) {
+    if(COUNTER_WEB_APP)status.textContent='URL ระบบนับผู้เข้าชมไม่ถูกต้อง';
+    return;
+  }
+  status.textContent='กำลังอัปเดตยอดเข้าชม…';
+  try {
+    const token=dailyVisitorToken();
+    const controller=new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),12000);
+    // POST แบบ simple request ไม่ต้องพึ่ง CORS สำหรับการบันทึกยอด
+    try {
+      await fetch(endpoint,{
+        method:'POST', mode:'no-cors', credentials:'omit', referrerPolicy:'no-referrer',
+        body:new URLSearchParams({action:'visit',visitor:token}),signal:controller.signal
+      });
+    } catch (_) {
+      // คำขออาจถึงเซิร์ฟเวอร์แล้ว จึงตรวจสอบโดยอ่านข้อมูลอีกครั้ง
+    } finally { clearTimeout(timeout); }
+    const result=await getCounterStats(endpoint,token);
+    if (!result || result.ok!==true || !Number.isSafeInteger(result.today) || !Number.isSafeInteger(result.total) || result.today<0 || result.total<result.today) throw new Error('Bad stats');
+    $('visitorToday').textContent=result.today.toLocaleString('th-TH');
+    $('visitorTotal').textContent=result.total.toLocaleString('th-TH');
+    status.textContent=result.counted?'อัปเดตยอดเข้าชมแล้ว':'แสดงยอดล่าสุด แต่ยังยืนยันการเข้าชมครั้งนี้ไม่ได้';
+  } catch (_) {
+    status.textContent='ไม่สามารถโหลดสถิติได้ในขณะนี้';
+  }
+}
+initVisitorCounter();
+
 </script>
 </body>
 </html>
